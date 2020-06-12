@@ -6,7 +6,7 @@ Optional: moving label(s) and/or fixed label(s)
 Warped moving image and fixed image
 Warped moving label(s) and fixed image label(s)
 
-## Data loader - an superset of val / test data
+## Data loader - a superset of val / test data
 Training data loader requires a union of 'network input' and 'loss input'
 Val / test data loader requires a union of 'network input' and 'loss input'
 
