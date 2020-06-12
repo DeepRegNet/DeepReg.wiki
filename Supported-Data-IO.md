@@ -3,8 +3,8 @@ Compusory: moving image and fixed image
 Optional: moving label(s) and/or fixed label(s)
 
 ## Loss input
-warped moving image and fixed image
-warped moving label(s) and fixed image label(s)
+Warped moving image and fixed image
+Warped moving label(s) and fixed image label(s)
 
 ## Data loader - an superset of val / test data
 Training data loader requires a union of 'network input' and 'loss input'
@@ -13,7 +13,7 @@ Val / test data loader requires a union of 'network input' and 'loss input'
 ## Training sampling methods
 Sampling for multiple labels
 Sampling for multiple subjects each with multiple images
-(see the )
+(see the Supported Data Loaders)
 
 
 ## Network (inference) output
