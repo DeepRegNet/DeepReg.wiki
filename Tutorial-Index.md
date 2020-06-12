@@ -6,7 +6,7 @@ Loss between labels
 
 ## How to add a new network
 
-## How to arrange your data for using predefined data loaders
+## How to arrange your data files and folders for using predefined data loaders
 
 ## How to add a new data loader
 
