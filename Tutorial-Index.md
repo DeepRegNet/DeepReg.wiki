@@ -1,21 +1,27 @@
 For R1.0
 
 ## Get started with registration using deep learning
+[Go to the tutorial][https://github.com/ucl-candi/DeepReg/blob/21-tutorial-registration/tutorials/registration.md]
 
 ## Get started with demos
-
-## What options are in configuration
-
-## How to perform an experiment such as random-split and cross-validation
-
-## How to add a new loss
-Loss between images 
-Loss between labels
-
-## How to add a new network
+[Go to the tutorial]
 
 ## How to arrange your data files and folders for using predefined data loaders
+[Go to the tutorial]
+
+## What options are in configuration
+[Go to the tutorial]
+
+## How to perform an experiment such as random-split and cross-validation
+[Go to the tutorial]
+
+## How to add a new loss
+[Go to the tutorial]
+
+## How to add a new network
+[Go to the tutorial]
 
 ## How to add a new data loader
+[Go to the tutorial]
 
  
