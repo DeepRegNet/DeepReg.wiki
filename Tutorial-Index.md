@@ -1,5 +1,7 @@
 For R1.0
 
+## Get started with registration using deep learning
+
 ## Get started with demos
 
 ## What options are in configuration
