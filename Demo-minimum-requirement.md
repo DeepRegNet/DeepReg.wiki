@@ -21,3 +21,7 @@ Results: Provide at least one piece of numerical metric (Dice, distance error, e
 ## A 'readme.md' file
 Briefly describe the clinical application and the need for registration;
 Acknowledge data source.
+
+## Code style
+Please restrict using external 
+See general [Contribution Guide](https://github.com/ucl-candi/DeepReg/blob/master/docs/CONTRIBUTING.md)
