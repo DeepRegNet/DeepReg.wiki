@@ -11,7 +11,7 @@ Avoid slow and large data set download.
 
 ## Training
 - Each demo should have a 'demo_train.py' script;
-- This is accompanied by a config file in the same folder;
+- This is accompanied by a config file in the same folder.
 
 ## Predicting
 - Each demo should have a 'demo_predict.py' script;  
@@ -24,4 +24,4 @@ Avoid slow and large data set download.
 
 ## Code style
 - Please restrict using external libraries or anything unsupported by [Colab](colab.research.google.com) or [Azure](https://notebooks.azure.com/);  
-- See general [Contribution Guide](https://github.com/ucl-candi/DeepReg/blob/master/docs/CONTRIBUTING.md)
+- See general [Contribution Guide](https://github.com/ucl-candi/DeepReg/blob/master/docs/CONTRIBUTING.md).
