@@ -1,7 +1,7 @@
 For R1.0
 
 ## Setup
-[Go to the tutorial](https://github.com/ucl-candi/DeepReg/blob/master/tutorials/registration.md)
+[Go to the tutorial](https://github.com/ucl-candi/DeepReg/blob/master/tutorials/setup.md)
 
 ## Get started with registration using deep learning
 [Go to the tutorial](https://github.com/ucl-candi/DeepReg/blob/master/tutorials/registration.md)
