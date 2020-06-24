@@ -1,16 +1,16 @@
 For R1.0
 
 ## Setup
-[Go to the tutorial]
+[Go to the tutorial](https://github.com/ucl-candi/DeepReg/blob/master/tutorials/registration.md)
 
 ## Get started with registration using deep learning
-[Go to the tutorial](https://github.com/ucl-candi/DeepReg/blob/21-tutorial-registration/tutorials/registration.md)
+[Go to the tutorial](https://github.com/ucl-candi/DeepReg/blob/master/tutorials/registration.md)
 
 ## Get started with demos
 [Go to the tutorial]
 
 ## Training data sampling options
-[Go to the tutorial](https://github.com/ucl-candi/DeepReg/blob/21-tutorial-registration/tutorials/sampling.md)
+[Go to the tutorial](https://github.com/ucl-candi/DeepReg/blob/master/tutorials/sampling.md)
 
 ## Configuration options 
 [Go to the tutorial]
