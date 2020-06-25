@@ -13,7 +13,7 @@ For R2.0
 
 # How-to guides
 
-## How to configure DeepReg
+## How to configure DeepReg options
 [Go to the tutorial]
 
 ## How to arrange data files and folders to use predefined data loaders
@@ -32,6 +32,6 @@ For R2.0
 [Go to the tutorial]
 
 # Other topics
-## Training data sampling options
+## Data sampling options in predefined loaders
 [Go to the tutorial](https://github.com/ucl-candi/DeepReg/blob/master/tutorials/sampling.md)
  
