@@ -1,7 +1,9 @@
-For R1.0
+For R2.0
 
-## Setup
+# System setup
 [Go to the tutorial](https://github.com/ucl-candi/DeepReg/blob/master/tutorials/setup.md)
+
+# Get-started tutorials
 
 ## Get started with registration using deep learning
 [Go to the tutorial](https://github.com/ucl-candi/DeepReg/blob/master/tutorials/registration.md)
@@ -9,10 +11,9 @@ For R1.0
 ## Get started with demos
 [Go to the tutorial]
 
-## Training data sampling options
-[Go to the tutorial](https://github.com/ucl-candi/DeepReg/blob/master/tutorials/sampling.md)
+# How-to guides
 
-## Configuration options 
+## How to configure DeepReg
 [Go to the tutorial]
 
 ## How to arrange data files and folders to use predefined data loaders
@@ -30,4 +31,7 @@ For R1.0
 ## How to add a new data loader
 [Go to the tutorial]
 
+# Other topics
+## Training data sampling options
+[Go to the tutorial](https://github.com/ucl-candi/DeepReg/blob/master/tutorials/sampling.md)
  
