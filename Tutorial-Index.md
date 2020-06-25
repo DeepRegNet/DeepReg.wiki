@@ -15,8 +15,8 @@ For R1.0
 ## Configuration options 
 [Go to the tutorial]
 
-## How to arrange your data files and folders for using predefined data loaders
-[Go to the tutorial]
+## How to arrange data files and folders to use predefined data loaders
+[Go to the tutorial](https://github.com/ucl-candi/DeepReg/blob/master/tutorials/predefined_loader.md)
 
 ## How to perform an experiment such as random-split and cross-validation
 [Go to the tutorial]
