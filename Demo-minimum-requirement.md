@@ -1,7 +1,7 @@
 # v0.3 - moved from #9
 
 - Each demo will have an independent folder directly under the 'Demos';  
-- Name the folder as [loader-type]_[image-modality]_[organ-disease]_[optional:brief-remark], e.g. `unpaired_ultrasound_prostate` or `grouped_mr_brain_logitudinal`;
+- Name the folder as `[loader-type]_[image-modality]_[organ-disease]_[optional:brief-remark]`, e.g. `unpaired_ultrasound_prostate` or `grouped_mr_brain_logitudinal`;
 - For simplicity and ease to convert to notebooks later, avoid sub-folders and separate files for additional functions/classes;
 - Experiment using cross-validation or random splitting is NOT encouraged, unless the purpose of the demo is to demonstrate how to design experiments. 
 
