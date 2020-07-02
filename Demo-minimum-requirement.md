@@ -7,13 +7,13 @@
 
 ## Open accessible data
 - Each demo should have a 'demo_data.py' script to automatically download demo data;  
-- Data should be hosted in a reliable and efficient (not stored in this repo please) online storage, Kaggle, GitHub and zenodo are all options for non-login access (avoid google drive for known accessibility issues);
+- Data should be hosted in a reliable and efficient (not stored in this repo please) online storage, Kaggle, GitHub and Zendoo are all options for non-login access (avoid google drive for known accessibility issues);
 - Relevant dataset folder structure to utilise the supported loaders can be either pre-arranged in data source or scripted after downloading;
 Avoid slow and large data set download.
 
 ## Training
 - Each demo should have a 'demo_train.py' script;
-- This is accompanied by a config file in the same folder.
+- This is accompanied by a config yaml file in the same folder - please use the same folder name for the config file.
 
 ## Predicting
 - Each demo should have a 'demo_predict.py' script;  
