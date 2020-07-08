@@ -19,7 +19,7 @@ Avoid slow and large data set download.
 ## Predicting
 - Each demo should have a 'demo_predict.py' script;  
 - A pre-trained model must be available for downloading, e.g. the same as data (not stored in this repo please); 
-- The pre-trained model, e.g. ckpt file, should also be downloaded under `dataset` folder; 
+- The pre-trained model, e.g. a ckpt file, should also be downloaded under `dataset` folder; 
 - Results: Provide at least one piece of numerical metric (Dice, distance error, etc) and one piece of visualisation to show the efficacy of the registration (optimum performance is not required here).
 
 ## A 'readme.md' file
