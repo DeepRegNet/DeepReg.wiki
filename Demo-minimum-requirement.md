@@ -23,11 +23,13 @@ Avoid slow and large data set download.
 - Results: Provide at least one piece of numerical metric (Dice, distance error, etc) and one piece of visualisation to show the efficacy of the registration (optimum performance is not required here).
 
 ## A 'readme.md' file
-- Author name and email;
-- A step-by-step instruction how the demo can be run - preferably using the demo folder as working directory;
-- Briefly describe the clinical application and the need for registration;  
-- Acknowledge data source.
-- Demos do not need to be unit-tested. Record the version # of DeepReg that the demo has been tested.
+The markdown file should contain the following sections:
+- [Demo name] - Use the first-level subheading with # and all the following are using the second-level subheadings with ##;
+- [Author] Author name and email (You can opt to be anonymous by using DeepReg Core Development Team);
+- [Instruction] A step-by-step instruction how the demo can be run - preferably using the demo folder as working directory;
+- [Application] Briefly describe the clinical application and the need for registration;  
+- [Data] Acknowledge data source.
+- [Tested DeepReg Version] Demos do not need to be unit-tested. Record the version # of DeepReg that the demo has been tested.
 
 ## Code style
 - Please restrict using external libraries or anything unsupported by [Colab](colab.research.google.com) or [Azure](https://notebooks.azure.com/);  
