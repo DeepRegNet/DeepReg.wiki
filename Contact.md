@@ -6,4 +6,4 @@ For matters in regarding the Code of Conduct, such as a complaint, please email 
 Alternatively, please contact one or more members of the CoC committee as appropriate:  
 - Nina Montana Brown (nina.brown.15@ucl.ac.uk)  
 - Ester Bonmati (e.bonmati@ucl.ac.uk)  
-- matt clarkson (m.clarkson@ucl.ac.uk)  
+- Matt Clarkson (m.clarkson@ucl.ac.uk)  
