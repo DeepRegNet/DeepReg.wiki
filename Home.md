@@ -1,1 +1,1 @@
-Welcome to the DeepReg wiki!
+[[_TOC_]]
