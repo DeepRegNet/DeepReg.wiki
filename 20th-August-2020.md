@@ -4,13 +4,11 @@
 
 ## Agenda
 
-Presentation:
+## Chair: YH
 
-Chair: Yipeng
+### Minutes: AG
 
-Minutes:
-
-Attendance:
+### Attendance:
 
 Yunguan Fu YF
 
