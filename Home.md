@@ -1,4 +1,5 @@
 # DeepReg Dev Meeting Minutes
+* [27th August 2020](https://github.com/DeepRegNet/DeepReg/wiki/27th-August-2020)
 * [20th August 2020](https://github.com/DeepRegNet/DeepReg/wiki/20th-August-2020)
 * [13th August 2020](https://github.com/DeepRegNet/DeepReg/wiki/13th-August-2020)
 * [30th July 2020](https://github.com/DeepRegNet/DeepReg/wiki/30th-July-2020)
