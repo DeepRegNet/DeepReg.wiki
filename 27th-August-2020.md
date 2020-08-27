@@ -3,13 +3,11 @@
 
 ## Agenda
 
-Presentation:
+# Chair: YH
 
-Chair: Yipeng
+# Minutes: AG
 
-Minutes:
-
-Attendance:
+# Attendance:
 
 Yunguan Fu YF
 
@@ -33,7 +31,7 @@ Remi Delaunay RD
 
 Nina Montana Brown NMB
 
-Apologies:
+# Apologies:
 
   
 
