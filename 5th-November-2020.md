@@ -28,3 +28,8 @@ YF: Release summary. Automated releases to PyPi still in development, with the i
 ZB: Arguments for and against integration with 3D slicer. Low priority for now  
 MP: Installation link should be changed to reflect difference between ssh/https  
 NB: Code coverage still not 100 percent. Any volunteers for a test review?  
+YF: Structural functionality demanded by end users e.g. adding mixed precision, checkpoints/training interruption, TFRecord. Any volunteers?  
+MC: Recommend better functionality to enable pluggable customisations without having to modify source code  
+YH: Task allocation - how to identify individuals' availability and what tasks each person is prepared to do?  
+YF: Task allocation - suggests a tracking spreadsheet  
+MC: Task allocation - suggests focused discussion and task-setting in dev meetings  
