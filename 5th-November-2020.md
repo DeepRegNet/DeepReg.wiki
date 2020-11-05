@@ -18,6 +18,9 @@ Stefano Blumberg SB
 Remi Delauny RD  
 Qianye Yang QY  
   
+## Welcome:
+Bryan Ko!  
+    
 ## Agenda:  
 No fixed agenda today  
 
