@@ -39,7 +39,8 @@ ZB: Release scheduling
 ## Improving Demos:  
 - YH: urges people to explore hyperparameter tuning, adding data, enlarging networks etc. to improve performance
 - validation against other techniques is also favourable
-- ties into issue #536, but requires its own ticket. offline with YH to identify a demo and to improve performance in first instance.
+- ties into issue #536, but requires its own ticket.
+- AG to discuss offline with YH, and to raise ticket. Must identify a demo and to improve performance in first instance.
 
 ## Release Scheduling:
 - Periodic Github release scheduling hasn't been tested yet.  
