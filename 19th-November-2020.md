@@ -26,9 +26,6 @@ YH: How to make DeepReg work for specific applications (demo review)
 ZB: Release scheduling
   
 
-## JOSS paper:
-Accepted, well done!
-
 ## Ticket Review:  
 - 459: assigned to MP
 - 468: YF
