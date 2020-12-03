@@ -12,10 +12,9 @@ Yipeng Hu YH
 Bryan Ko BK  
 Zhe Min ZM  
 Nina Montana Brown NB  
-Mark Pinnock MP  
+Mark Pinnock MP   
 
 ## Apologies:
-Stefano Blumberg SB  
 Matt Clarkson MC  
 Qianye Yang QY  
 Remi Delauny RD  
