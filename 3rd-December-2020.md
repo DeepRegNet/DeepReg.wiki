@@ -2,8 +2,8 @@
   
 
 ## Attendance:  
-Alex Grimwood AG 
-Stefano Blumberg SB 
+Alex Grimwood AG   
+Stefano Blumberg SB   
 Ester Bonmati EB   
 Zac Baum ZB  
 Adria Casamitjana AC  
