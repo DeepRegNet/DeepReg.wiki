@@ -42,6 +42,12 @@ Ad hoc agenda
 
 - SB is also keen to refine the config files. NB asked to be kept in the loop as parallel tasks are ongoing.
 
+- YF urges everyone to think about the next paper / project
+
+- Finally, suggestions for future additions:
+  - JAX (significant refactoring required)
+  - TF2 (compatibility and software/hardware requirements are significant barriers to implementation right now)
+
 ## Next Meeting January 17th 2021
 
 
