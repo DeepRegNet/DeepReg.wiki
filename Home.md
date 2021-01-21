@@ -1,4 +1,5 @@
 # DeepReg Dev Meeting Minutes
+* [21st January 2021](https://github.com/DeepRegNet/DeepReg/wiki/21st-January-2021)
 * [3rd December 2020](https://github.com/DeepRegNet/DeepReg/wiki/3rd-December-2020)
 * [19th November 2020](https://github.com/DeepRegNet/DeepReg/wiki/19th-November-2020)
 * [5th November 2020](https://github.com/DeepRegNet/DeepReg/wiki/5th-November-2020)
